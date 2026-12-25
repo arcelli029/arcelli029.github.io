@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费做h5的网站_在线制作H5页面平台_免代码设计工具</title>
+<meta name="description" content="免费做h5的网站提供在线H5页面制作服务，无需编程即可拖拽设计营销落地页、邀请函与活动专题，支持响应式预览、素材库与一键发布。">
+<meta name="keywords" content="免费做h5的网站,H5页面制作,在线设计工具,免代码H5">
+<link rel="canonical" href="https://h5.example.com/">
+<meta property="og:title" content="免费做h5的网站_在线制作H5页面平台_免代码设计工具">
+<meta property="og:description" content="免费做h5的网站，拖拽即可完成H5页面设计，支持响应式预览与一键分享，适合活动邀请、品牌展示与节日营销。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费做h5的网站",
+  "url": "https://h5.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "在线H5页面制作平台，提供免代码拖拽设计、响应式预览与一键发布能力。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费做h5的网站",
+    "url": "https://h5.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://h5.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#2b3fa8;
+  --accent:#f76707;
+  --ink:#1c2230;
+  --muted:#5b6478;
+  --line:#dfe4f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --ok:#0ca678;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,34,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink);font-size:.95rem;position:relative;padding:.2rem 0}
+nav a:hover{color:var(--brand);text-decoration:none}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer
+}
+.btn{
+  display:inline-block;border:0;cursor:pointer;border-radius:999px;
+  padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:#eef2ff;text-decoration:none}
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#dbe3ff 0%,transparent 60%),linear-gradient(160deg,#ffffff, #eef2ff);
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;background:#e7ecff;color:var(--brand-deep);font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-visual{
+  background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem;
+  border:1px solid var(--line)
+}
+.hero-visual img{border-radius:14px}
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);border-color:#c3cdf5;box-shadow:0 16px 36px rgba(43,63,168,.14)}
+.card .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#eef2ff;color:var(--brand);font-size:1.2rem;margin-bottom:.8rem}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.93rem;color:var(--muted);margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid #b9c5ff;outline-offset:2px}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 220px;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;
+  font-size:.95rem;background:#fff;color:var(--ink)
+}
+.search-row input:focus{outline:3px solid #b9c5ff;border-color:var(--brand)}
+#searchHint{font-size:.85rem;color:var(--muted);min-height:1.4em}
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.tpl{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.tpl:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(43,63,168,.14)}
+.tpl img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tpl-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tpl-body p{font-size:.9rem;color:var(--muted);margin:0}
+.tpl-tag{font-size:.75rem;background:#fff3e6;color:#c2500a;border-radius:999px;padding:.15rem .6rem;align-self:flex-start}
+.tpl-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#ffe3e3;border-color:#ffa8a8;color:#c92a2a}
+.fav-btn.saved{background:#e6fcf5;border-color:#63e6be;color:#0b7285}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{padding-left:1.6rem;position:relative;margin-bottom:.7rem;color:var(--muted);font-size:.95rem}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:focus-visible{outline:3px solid #b9c5ff;outline-offset:-3px}
+.faq-q span.arrow{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q span.arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#5f7bf5);color:#fff;border-radius:24px;
+  padding:clamp(2rem,4vw,3rem);text-align:center;box-shadow:0 18px 40px rgba(43,63,168,.25)
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e6eaff;max-width:38rem;margin:0 auto 1.5rem}
+.cta-band .btn{background:#fff;color:var(--brand-deep)}
+.toolbar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:70}
+.tool{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);display:grid;place-items:center;transition:.2s
+}
+.tool:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+footer.site{background:#141a2b;color:#c6cee3;padding:2.5rem 0 1.5rem;margin-top:1rem}
+footer.site a{color:#c6cee3}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem}
+.copy{border-top:1px solid #26304a;margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.8rem 4vw 1.2rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid #f0f2f8}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">免费做h5的网站<span>.</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">平台能力</a></li>
+        <li><a href="#templates">模板中心</a></li>
+        <li><a href="#workflow">制作流程</a></li>
+        <li><a href="#scenarios">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#start">立即开始</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线 H5 设计 · 免代码 · 即刻发布</span>
+        <h1>免费做h5的网站，让营销页面像搭积木一样完成</h1>
+        <p class="lead">在浏览器里打开免费做h5的网站，用拖拽方式组合图文、按钮、表单与动效组件，十分钟搭出一页适配手机屏幕的 H5 页面，支持实时响应式预览与链接分享。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览模板中心</a>
+          <a class="btn btn-ghost" href="#workflow">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>可直接套用的页面模板</span></div>
+          <div class="stat"><strong>10 分钟</strong><span>从空白到可分享页面</span></div>
+          <div class="stat"><strong>0 行代码</strong><span>拖拽与属性面板完成排布</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="设计师在电脑上使用免费做h5的网站进行在线页面排版" width="900" height="620" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>在线 H5 制作平台的核心能力</h2>
+        <p>免费做h5的网站把页面设计拆解成可复用的组件与画布规则，编辑界面直观，输出结果在手机端同样稳定。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">▦</div>
+          <h3>拖拽式画布</h3>
+          <p>图文、按钮、轮播、表单等组件可直接拖入画布，自由调整顺序与间距，页面结构随内容自动流动。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◧</div>
+          <h3>响应式预览</h3>
+          <p>同一页面在手机、平板与桌面端按比例伸缩，图片自适应容器宽度，避免内容溢出与错位。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>素材与配色库</h3>
+          <p>内置主题色板与可商用图片素材，统一页面视觉语言，替换配色后整页风格同步更新。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>轻量动画</h3>
+          <p>为标题、卡片与按钮添加淡入、上滑等克制动效，控制触发时机，兼顾观感与加载速度。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⤴</div>
+          <h3>一键发布分享</h3>
+          <p>生成独立链接与二维码，可嵌入公众号、社群与线下物料，扫码即开，无需安装任何客户端。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>表单与线索收集</h3>
+          <p>在页面中插入报名、预约、咨询等表单组件，提交结果集中查看，方便后续跟进与整理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="templates">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>模板中心：按主题快速找到合适版式</h2>
+        <p>模板覆盖活动邀请、品牌介绍、节日营销、招聘与产品发布等常见方向，点击分类标签即可筛选，也可输入关键词直接查找。</p>
+      </div>
+      <div class="filters" role="group" aria-label="模板分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="活动">活动邀请</button>
+        <button class="chip" data-cat="品牌">品牌介绍</button>
+        <button class="chip" data-cat="节日">节日营销</button>
+        <button class="chip" data-cat="招聘">招聘招募</button>
+        <button class="chip" data-cat="产品">产品发布</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="tplSearch" placeholder="搜索模板，例如：邀请、年终、发布会" aria-label="搜索模板">
+      </div>
+      <p id="searchHint" aria-live="polite"></p>
+      <div class="tpl-grid" id="tplGrid">
+        <article class="tpl" data-cat="活动" data-key="邀请 年会 活动 签到">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=760&q=70" alt="年会活动邀请H5模板预览，深蓝舞台与嘉宾信息版式" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">活动邀请</span>
+            <h3>年会邀请函</h3>
+            <p>含时间地点、议程安排与签到入口，适合企业年度聚会线上邀约。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="128">赞 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tpl" data-cat="品牌" data-key="品牌 介绍 故事 企业">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=760&q=70" alt="品牌介绍H5模板预览，团队协作照片与品牌历程时间轴" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">品牌介绍</span>
+            <h3>品牌故事长图页</h3>
+            <p>用时间轴讲述发展历程，穿插团队与门店实景，适合对外展示。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="96">赞 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tpl" data-cat="节日" data-key="节日 营销 促销 年终">
+          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=760&q=70" alt="节日营销H5模板预览，暖色礼盒与限时优惠信息区块" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">节日营销</span>
+            <h3>年终焕新专题</h3>
+            <p>优惠卡片与倒计时组件组合，适合节点促销与会员活动推送。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="203">赞 203</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tpl" data-cat="招聘" data-key="招聘 招募 岗位 团队">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=760&q=70" alt="招聘招募H5模板预览，岗位卡片与办公环境照片" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">招聘招募</span>
+            <h3>校园招聘手册</h3>
+            <p>岗位列表可折叠展开，附带投递入口与团队介绍模块。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="74">赞 74</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tpl" data-cat="产品" data-key="产品 发布 新品 介绍">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=760&q=70" alt="产品发布H5模板预览，新品主图与参数对比卡片" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">产品发布</span>
+            <h3>新品发布页</h3>
+            <p>主图轮播搭配卖点列表，突出新品亮点与预约体验入口。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="151">赞 151</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tpl" data-cat="活动" data-key="活动 沙龙 报名 线下">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=760&q=70" alt="线下沙龙报名H5模板预览，分享会现场照片与报名表单位置" loading="lazy" width="760" height="475">
+          <div class="tpl-body">
+            <span class="tpl-tag">活动邀请</span>
+            <h3>线下沙龙报名页</h3>
+            <p>简洁的介绍加一张报名表，适合小型分享会快速收集名单。</p>
+            <div class="tpl-foot">
+              <button class="like-btn" data-likes="58">赞 58</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四步完成一页 H5，从构思到分享</h2>
+        <p>免费做h5的网站把复杂的前端排版收敛成可视化操作，每一步都有清晰的完成标准。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>选择底版</h3><p>从模板或空白页起步，确定页面讲述顺序与信息主次关系。</p></div>
+        <div class="step"><h3>替换内容</h3><p>上传本地图片、输入标题与正文，文字自动适配容器宽度。</p></div>
+        <div class="step"><h3>设置动效</h3><p>为关键区块添加淡入与上滑效果，设定出现顺序与停留视线。</p></div>
+        <div class="step"><h3>预览发布</h3><p>多端预览确认无误后发布，复制链接或二维码对外分享。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="wrap split">
+      <div>
+        <h2>哪些场景适合用在线工具做 H5</h2>
+        <p>当一次传播需要“一个可点击的页面”时，H5 往往比长图更灵活、比小程序更轻便。免费做h5的网站适合预算有限但需要快速上线的团队。</p>
+        <ul class="checklist">
+          <li>活动邀请与议程发布，支持随时修改时间地点。</li>
+          <li>品牌与门店介绍，图文混排并附地图与联系方式。</li>
+          <li>节日促销专题，卡片式优惠信息在手机上更易阅读。</li>
+          <li>招聘与社团招募，岗位信息可折叠展开不显冗长。</li>
+          <li>产品发布与预约试听，表单组件直接承接线索。</li>
+          <li>内部通知与培训安排，链接可定向推送给相关同事。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="运营人员在手机上查看通过免费做h5的网站生成的营销页面" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于免费做h5的网站常见问题</h2>
+        <p>整理了几个使用过程中被问得最多的问题，点击标题可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">真的可以免费使用吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础编辑、模板套用与链接分享都提供免费额度，个人和小团队日常制作完全够用。若需要更多页面数量、绑定独立域名或去除页脚标识，可再考虑升级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会前端技术也能做好页面吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要写代码。画布上的元素全部通过拖拽和属性面板调整，宽高使用相对单位自动伸缩，图片也做了自适应处理，习惯做文档就能上手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">做好的 H5 页面能在手机上正常显示吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。编辑时就能切换手机、平板与桌面三种预览宽度，布局随屏幕比例流动，文字与图片不会溢出容器，分享出去的链接在微信与浏览器中均可正常打开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面加载会不会很慢？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台默认对图片做压缩与懒加载处理，动效以轻量过渡为主，避免过重脚本拖慢首屏，适合在移动网络下浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动结束后还能继续修改内容吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。只要链接未被停用，就能回到编辑器调整文案、替换图片或关闭表单，修改后再次发布即生效，无需重新分发链接。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>现在就开始做你的第一页 H5</h2>
+        <p>无需安装软件、无需购买服务器。打开免费做h5的网站，选一个模板，替换成自己的内容，把链接发给需要的人即可。</p>
+        <a class="btn" href="#templates">挑选模板</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toolbar" aria-label="页面快捷操作">
+  <button class="tool" id="copyLink" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button class="tool" id="backTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于平台</h4>
+        <p style="font-size:.9rem;margin-top:.5rem">免费做h5的网站专注于在线 H5 页面制作，提供免代码拖拽设计、响应式预览与快速分享能力，帮助团队用更短时间完成一页可传播的页面。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#features">平台能力</a></li>
+          <li><a href="#templates">模板中心</a></li>
+          <li><a href="#workflow">制作流程</a></li>
+          <li><a href="#start">立即开始</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#scenarios">适用场景</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@h5.example.com</li>
+          <li>工作日 09:00—18:00</li>
+          <li>支持在线留言与邮件咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 免费做h5的网站 · 在线 H5 页面制作平台</span>
+      <span>关键词：免费做h5的网站 / 在线制作 / 免代码设计</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 模板筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#tplGrid .tpl');
+  var search=document.getElementById('tplSearch');
+  var hint=document.getElementById('searchHint');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var catOk=activeCat==='all'||c.dataset.cat===activeCat;
+      var kwOk=!kw||c.dataset.key.toLowerCase().indexOf(kw)>-1||c.querySelector('h3').textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)count++;
+    });
+    hint.textContent=cards.length?('共找到 '+count+' 个匹配模板'+(kw?'（关键词：'+search.value.trim()+'）':'')):'';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      activeCat=ch.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  applyFilter();
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='赞 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='赞 '+(base+1);
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'已收藏':'收藏';
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
