@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看视频在线观看搞笑_热门搞笑短视频在线看_每日爆笑合集</title>
+<meta name="description" content="好看视频在线观看搞笑专区，汇集热门搞笑短视频、日常爆笑合集与幽默短剧，随时随地在线观看，轻松解压笑不停。">
+<link rel="canonical" href="https://www.haokan-laugh.example/">
+<meta name="theme-color" content="#1d3b8f">
+<style>
+:root{
+  --brand:#1d3b8f;
+  --brand-2:#3a63d8;
+  --brand-soft:#e8edfb;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#141a26;
+  --ink-2:#495468;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(29,59,143,.10);
+  --shadow-hover:0 16px 38px rgba(29,59,143,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(29,59,143,.35);
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:transform .25s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(255,122,69,.22),transparent 60%),
+    radial-gradient(760px 420px at 6% 0%,rgba(58,99,216,.18),transparent 62%),
+    linear-gradient(180deg,#eef2fd,#f5f7fc);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.5px}
+.hero h1 strong{color:var(--brand);position:relative}
+.hero h1 strong::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;
+  background:linear-gradient(90deg,rgba(255,122,69,.45),rgba(255,122,69,0));z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:56ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(29,59,143,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(29,59,143,.34)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;background:#0e1526;
+  box-shadow:0 24px 50px rgba(15,23,42,.28);
+  aspect-ratio:16/11;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero-media .play{
+  position:absolute;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;
+  background:rgba(255,255,255,.94);display:grid;place-items:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .22s;
+}
+.hero-media .play::after{
+  content:"";border-left:22px solid var(--brand);border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px;
+}
+.hero-media:hover .play{transform:scale(1.08)}
+.hero-media .tagline{
+  position:absolute;left:16px;bottom:16px;right:16px;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;color:#fff;
+  background:linear-gradient(0deg,rgba(8,12,24,.75),transparent);
+  padding:2.2rem .9rem .9rem;margin:-2.2rem -16px -16px;border-radius:0 0 22px 22px;
+  font-size:.88rem;
+}
+
+/* ===== Section common ===== */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin-top:.3rem}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== Filters ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;
+}
+.search input{flex:1;border:0;outline:0;font-size:.95rem;background:transparent;color:var(--ink);min-width:0}
+.search .ico{color:var(--ink-2)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.count{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+
+/* ===== Cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.25rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d2f0}
+.card .thumb{position:relative;aspect-ratio:16/10;background:#eef1f8;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(10,14,26,.82);color:#fff;
+  font-size:.72rem;padding:.12rem .5rem;border-radius:6px;font-variant-numeric:tabular-nums;
+}
+.card .cat{
+  position:absolute;left:10px;top:10px;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+}
+.card-body{padding:.95rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body .desc{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.card-foot{display:flex;align-items:center;gap:.7rem;margin-top:.2rem;font-size:.82rem;color:var(--ink-2)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.28rem .6rem;border-radius:9px;
+  border:1px solid var(--line);font-size:.8rem;color:var(--ink-2);transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.like-btn[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:#d9531e;font-weight:700}
+.fav-btn[data-on="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Features ===== */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feat:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feat .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:900;margin-bottom:.7rem;
+}
+.feat h3{font-size:1.05rem}
+.feat p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ===== Split / Story ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split .pic{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.split .pic img{width:100%;height:100%;object-fit:cover}
+.split ul{padding-left:1.1rem;margin:0;color:var(--ink-2)}
+.split li{margin-bottom:.5rem}
+.split li b{color:var(--ink)}
+
+/* ===== FAQ ===== */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+details.item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.item[open]{border-color:#c7d2f0;box-shadow:var(--shadow)}
+details.item summary{
+  list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;line-height:1;transition:transform .2s;
+}
+details.item[open] summary::after{content:"−"}
+details.item .ans{font-size:.9rem;color:var(--ink-2);padding:0 0 .9rem}
+
+/* ===== CTA band ===== */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 70%,#5b7ff0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 46px rgba(29,59,143,.28);
+}
+.band h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.band p{color:rgba(255,255,255,.86);margin-bottom:1.1rem}
+.band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.band .btn-primary:hover{background:#f0f3ff;color:var(--brand)}
+.band .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff}
+.band .btn-outline:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+
+/* ===== Footer ===== */
+footer.site{background:#101a33;color:#b9c3dd;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#b9c3dd;font-size:.9rem;display:block;padding:.2rem 0;transition:color .18s}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;line-height:1.8}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ===== Toast & top ===== */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#101a33;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 32px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:clamp(14px,3vw,32px);bottom:clamp(14px,3vw,32px);
+  width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:0 12px 28px rgba(29,59,143,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;z-index:70;font-size:1.1rem;
+}
+#top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#top:hover{background:var(--brand-2)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem 4vw .9rem;display:none;box-shadow:0 18px 30px rgba(15,23,42,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .6rem;border-radius:10px;font-size:1rem}
+  .split{grid-template-columns:1fr}
+  .split .pic{order:-1}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .count{width:100%;margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top-anchor">
+        <span class="mark" aria-hidden="true">好</span>
+        <span>好看视频在线观看搞笑</span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navlinks">
+        <span></span>
+      </button>
+      <div class="nav-links" id="navlinks">
+        <a href="#trending">热门推荐</a>
+        <a href="#rank">爆笑榜单</a>
+        <a href="#topics">搞笑主题</a>
+        <a href="#scene">观看场景</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top-anchor">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>每日更新 · 2026 冬季精选</span>
+        <h1>好看视频在线观看搞笑，<strong>随时随地解压笑不停</strong></h1>
+        <p class="lead">从日常爆笑名场面到办公室幽默短剧，从生活冷知识到沙雕表情包合集，好看视频在线观看搞笑专区把最容易让人会心一笑的内容集中呈现。打开即播，无需长时间加载，手机、平板与电脑都能流畅观看。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#trending">进入热门推荐 ▶</a>
+          <a class="btn btn-ghost" href="#rank">查看爆笑榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,800+</strong><span>搞笑视频在线可看</span></div>
+          <div><strong>18 个</strong><span>幽默主题分类</span></div>
+          <div><strong>每日 60+</strong><span>新增爆笑内容</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&w=1000&q=70" alt="一群朋友在客厅观看搞笑视频并开怀大笑" loading="eager" width="1000" height="688">
+        <button class="play" aria-label="播放今日搞笑精选" data-toast="正在加载今日搞笑精选，马上开始播放"></button>
+        <figcaption class="tagline">
+          <span>今日心动暴击 · 办公室名场面</span>
+          <span>03:24</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="trending">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Trending Now</span>
+        <h2>热门搞笑视频在线观看</h2>
+        <p>以下内容均为近期播放量增长较快的搞笑作品，支持按主题筛选与关键词搜索，帮助你快速找到想看的那一支。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="skip" for="q">搜索搞笑视频</label>
+          <input id="q" type="search" placeholder="输入关键词，例如：办公室 / 宠物 / 方言" autocomplete="off">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="职场" aria-pressed="false">职场</button>
+          <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+          <button class="chip" data-filter="宠物" aria-pressed="false">宠物</button>
+          <button class="chip" data-filter="方言" aria-pressed="false">方言</button>
+        </div>
+        <span class="count" id="count" aria-live="polite">共 8 支视频</span>
+      </div>
+
+      <div class="grid" id="videoGrid">
+
+        <article class="card" data-cat="职场" data-tags="办公室 老板 开会 职场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=640&q=70" alt="年轻上班族在办公室开会时的搞笑表情" loading="lazy" width="640" height="400">
+            <span class="cat">职场</span><span class="dur">02:48</span>
+          </div>
+          <div class="card-body">
+            <h3>周一早会名场面：老板刚说完我全忘了</h3>
+            <p class="desc">精确还原打工人周一的真实状态，从咖啡续命到会议走神，每一帧都想截图。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">1,268</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-tags="家庭 做饭 翻车 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=640&q=70" alt="厨房中做饭翻车引发全家人大笑的场景" loading="lazy" width="640" height="400">
+            <span class="cat">生活</span><span class="dur">03:12</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房翻车实录：我把蛋炒饭做成了粥</h3>
+            <p class="desc">新手下厨的十个高能瞬间，看完保证你对自己的厨艺重新燃起信心。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">974</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="宠物" data-tags="猫咪 萌宠 拆家 宠物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=640&q=70" alt="橘猫盯着镜头做出滑稽表情的萌宠画面" loading="lazy" width="640" height="400">
+            <span class="cat">宠物</span><span class="dur">01:56</span>
+          </div>
+          <div class="card-body">
+            <h3>橘猫拆家被抓包，它的反应让人笑出声</h3>
+            <p class="desc">三秒前的嚣张和三秒后的装傻，养宠人一眼就懂的日常名场面。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">2,031</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="方言" data-tags="方言 南方 普通话 方言">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=640&q=70" alt="年轻人用方言讲述段子时大笑的画面" loading="lazy" width="640" height="400">
+            <span class="cat">方言</span><span class="dur">04:05</span>
+          </div>
+          <div class="card-body">
+            <h3>南方人学普通话：一句话被说成三种版本</h3>
+            <p class="desc">从平翘舌到前后鼻音，方言梗密集输出，笑点几乎不给你喘息的机会。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">1,502</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-tags="加班 通勤 打工人 职场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="深夜写字楼里打工人面对电脑的幽默短剧剧照" loading="lazy" width="640" height="400">
+            <span class="cat">职场</span><span class="dur">02:33</span>
+          </div>
+          <div class="card-body">
+            <h3>打工人通勤发型进化史：从蓬松到服帖</h3>
+            <p class="desc">用造型变化表现打工人一天的心情曲线，看完只想说一句太真实了。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">886</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-tags="地铁 陌生人 尴尬 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=640&q=70" alt="地铁车厢里乘客互相礼让的搞笑瞬间" loading="lazy" width="640" height="400">
+            <span class="cat">生活</span><span class="dur">01:44</span>
+          </div>
+          <div class="card-body">
+            <h3>地铁尴尬瞬间合集：让座让出了三个回合</h3>
+            <p class="desc">陌生人之间的礼貌拉扯，笑点来自每个人心里都经历过的那句“您先请”。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">1,115</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="宠物" data-tags="狗狗 萌宠 误会 宠物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=640&q=70" alt="小狗听到开袋声立刻冲进厨房的搞笑画面" loading="lazy" width="640" height="400">
+            <span class="cat">宠物</span><span class="dur">02:10</span>
+          </div>
+          <div class="card-body">
+            <h3>狗狗听到零食袋的声音后，家里的地板都亮了</h3>
+            <p class="desc">速度与表情的双重暴击，养狗的人会秒懂这种条件反射是怎么练成的。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">1,763</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="方言" data-tags="东北 口音 段子 方言">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="朋友聚会中讲方言段子逗得众人前仰后合" loading="lazy" width="640" height="400">
+            <span class="cat">方言</span><span class="dur">03:38</span>
+          </div>
+          <div class="card-body">
+            <h3>东北朋友讲笑话：还没开口全场先笑了</h3>
+            <p class="desc">节奏感极强的东北口音自带音效，包袱一个接一个，适合下班后放松神经。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-on="false" aria-label="为这支视频点赞"><span aria-hidden="true">👍</span><span class="num">2,486</span></button>
+              <button class="fav-btn" data-on="false" aria-label="收藏这支视频"><span aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="empty" hidden>
+          <p><strong>没有找到匹配的视频</strong></p>
+          <p>试试更换关键词，或者点击“全部”查看所有搞笑内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Ranking</span>
+        <h2>本周爆笑榜单与观看点评</h2>
+        <p>榜单依据一周内的完播率、收藏量与分享次数综合排序，每一支都经过人工复核，确保内容轻松、无恶意玩梗。</p>
+      </div>
+
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="num">01</div>
+          <h3>宠物对零食的条件反射</h3>
+          <p>节奏快、笑点集中，适合碎片时间观看。观众点评：看完立刻想撸自家狗子。</p>
+        </div>
+        <div class="feat">
+          <div class="num">02</div>
+          <h3>方言段子专场</h3>
+          <p>语言节奏本身就是笑点，配合夸张表情，单条平均完播率超过八成。</p>
+        </div>
+        <div class="feat">
+          <div class="num">03</div>
+          <h3>办公室荒诞短剧</h3>
+          <p>把日常会议、周报和加班拍成连续剧，打工人看完直呼被监视了。</p>
+        </div>
+        <div class="feat">
+          <div class="num">04</div>
+          <h3>家庭厨房翻车记</h3>
+          <p>不完美才好笑，失败的过程比成功更有代入感，评论区变成大型安慰现场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1.2rem">
+            <span class="eyebrow">Topics</span>
+            <h2>什么样的搞笑内容值得反复看</h2>
+          </div>
+          <p>在好看视频在线观看搞笑内容，最受欢迎的不是刻意编排的笑料，而是那些“生活里真的发生过”的瞬间。真实感让笑点有了落点，观众会把自己代入进去，甚至忍不住转发给同款经历的同事和家人。</p>
+          <ul>
+            <li><b>节奏清晰</b>：三秒内进入情境，中段铺垫，结尾抛包袱，短视频也能有完整结构。</li>
+            <li><b>情绪友好</b>：不拿外貌、身份开玩笑，笑完之后不会觉得冒犯或被冒犯。</li>
+            <li><b>信息轻量</b>：不需要前情提要，随时打开随时能笑，适合通勤与午休。</li>
+            <li><b>可共情</b>：办公室、家庭、地铁、宠物，这些场景几乎每个人都遇到过。</li>
+          </ul>
+        </div>
+        <figure class="pic" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="朋友围坐一起观看搞笑视频并讨论评论内容" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="scene">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Scene</span>
+        <h2>把搞笑视频放进你的日常</h2>
+        <p>不同时间段看搞笑内容，收获的其实不一样。理解场景，才能让“在线观看”这件事真正服务于你的状态。</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="num">☕</div>
+          <h3>早晨通勤的清醒剂</h3>
+          <p>两分钟短剧配一杯咖啡，通勤路上人挤人也能笑出好心情，比刷坏消息更值得。</p>
+        </div>
+        <div class="feat">
+          <div class="num">🍜</div>
+          <h3>午休十分钟的下饭搭子</h3>
+          <p>打开一支方言段子或宠物合集，吃饭时不再空对着屏幕，胃口和心情一起回来。</p>
+        </div>
+        <div class="feat">
+          <div class="num">🌙</div>
+          <h3>睡前的情绪缓冲</h3>
+          <p>选择节奏舒缓的日常合集，把白天的紧绷一点点松开，再安心关灯。</p>
+        </div>
+        <div class="feat">
+          <div class="num">🎉</div>
+          <h3>家庭聚会的共享时刻</h3>
+          <p>投屏到电视上与家人一起看，笑点可以讨论，观点可以补充，客厅氛围立刻升温。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于好看视频在线观看搞笑的常见问题</h2>
+        <p>先把最常被问到的问题讲清楚，减少你在寻找内容时的犹豫。</p>
+      </div>
+      <div class="faq">
+        <details class="item" open>
+          <summary>页面上的搞笑视频需要下载客户端吗？</summary>
+          <div class="ans">不需要。所有推荐内容都可以直接在浏览器中打开观看，手机、平板和电脑端体验一致，页面会优先加载低码率版本，之后再自动切换清晰度。</div>
+        </details>
+        <details class="item">
+          <summary>视频更新频率是怎样的？</summary>
+          <div class="ans">工作日的上午与傍晚各有一轮更新，周末会补充家庭生活与宠物类合集，单日新增通常维持在 60 支左右，热门主题会做持续追踪。</div>
+        </details>
+        <details class="item">
+          <summary>怎样快速找到自己感兴趣的搞笑类型？</summary>
+          <div class="ans">可以直接使用上方的主题标签，或者在搜索框输入“职场”“宠物”“方言”等关键词，列表会即时过滤并显示匹配数量，清空关键词即可恢复全部内容。</div>
+        </details>
+        <details class="item">
+          <summary>看到不合适的玩笑内容可以反馈吗？</summary>
+          <div class="ans">可以。每支视频下方都支持收藏与点赞，如果在场景内容上带来困扰，也可以通过反馈渠道提交说明，我们会在核实后调整推荐权重或下架处理。</div>
+        </details>
+        <details class="item">
+          <summary>在移动网络下观看会消耗很多流量吗？</summary>
+          <div class="ans">页面采用延迟加载与按需播放，只有你真正点击播放时才加载视频流。建议在设置中开启省流模式，系统会自动降低初始清晰度。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>今天也别忘了笑一声</h2>
+          <p>收藏这份好笑清单，明天通勤路上、午休间隙、睡前十分钟，随时回来看看。好看视频在线观看搞笑，让轻松成为一种日常习惯。</p>
+          <div class="cta-row">
+            <button class="btn btn-primary" data-toast="已复制当前页面链接，快去分享给朋友吧">复制页面链接</button>
+            <a class="btn btn-outline" href="#trending">回到热门推荐</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=640&q=70" alt="朋友们聚在沙发上看搞笑视频一起大笑" loading="lazy" width="640" height="427" style="border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.22)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>好看视频在线观看搞笑</h4>
+        <p>专注轻松解压的搞笑短视频内容，覆盖职场、生活、宠物与方言等主题。在线即可观看，每日更新，随时打开随时笑。</p>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <a href="#trending">职场搞笑视频</a>
+        <a href="#trending">生活幽默合集</a>
+        <a href="#trending">萌宠爆笑瞬间</a>
+        <a href="#trending">方言段子专场</a>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#trending">热门推荐</a>
+        <a href="#rank">爆笑榜单</a>
+        <a href="#topics">搞笑主题</a>
+        <a href="#scene">观看场景</a>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#faq">内容反馈</a>
+        <a href="#topics">内容标准</a>
+        <a href="#top-anchor">返回顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 好看视频在线观看搞笑 · 轻松解压内容专区</span>
+      <span>最后更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好看视频在线观看搞笑",
+  "alternateName":"好看视频搞笑专区",
+  "url":"https://www.haokan-laugh.example/",
+  "description":"好看视频在线观看搞笑专区，汇集热门搞笑短视频、日常爆笑合集与幽默短剧，随时随地在线观看，轻松解压笑不停。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haokan-laugh.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"好看视频在线观看搞笑"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var empty = document.getElementById('empty');
+  var countEl = document.getElementById('count');
+  var input = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-tags') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (!kw) || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.hidden = shown !== 0;
+    countEl.textContent = '共 ' + shown + ' 支视频';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var debounce = null;
+  input.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞与收藏状态切换 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var favBtn = card.querySelector('.fav-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.getAttribute('data-on') === 'true';
+        var numEl = likeBtn.querySelector('.num');
+        var base = parseInt(numEl.textContent.replace(/[^\d]/g,''),10) || 0;
+        if(on){
+          likeBtn.setAttribute('data-on','false');
+          numEl.textContent = (base - 1).toLocaleString('en-US');
+          likeBtn.setAttribute('aria-pressed','false');
+        }else{
+          likeBtn.setAttribute('data-on','true');
+          numEl.textContent = (base + 1).toLocaleString('en-US');
+          likeBtn.setAttribute('aria-pressed','true');
+          toast('已点赞，感谢你的喜欢');
+        }
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.getAttribute('data-on') === 'true';
+        favBtn.setAttribute('data-on', on ? 'false' : 'true');
+        favBtn.innerHTML = on
+          ? '<span aria-hidden="true">☆</span>收藏'
+          : '<span aria-hidden="true">★</span>已收藏';
+        toast(on ? '已取消收藏' : '已加入收藏，稍后可在收藏夹查看');
+      });
+    }
+  });
+
+  /* 通用 Toast 按钮 */
+  document.querySelectorAll('[data-toast]').forEach(function(el){
+    el.addEventListener('click', function(ev){
+      var msg = el.getAttribute('data-toast');
+      if(msg.indexOf('复制') > -1){
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(location.href).catch(function(){});
+        }
+      }
+      toast(msg);
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navAs = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navAs.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === activeId) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
